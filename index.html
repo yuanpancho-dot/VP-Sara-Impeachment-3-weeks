@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Executive Communications Intelligence Report – VP Sara Duterte Impeachment</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+:root{--navy:#0b1f3a;--blue:#175cd3;--light:#f4f7fb;--gold:#d7a62a;--red:#c4323b;--green:#15803d;--text:#172033;}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--light);color:var(--text)}
+header{background:linear-gradient(135deg,#07182e,#123d71);color:white;padding:42px 5vw 34px}
+header h1{font-size:34px;margin:0 0 8px} header p{max-width:1050px;line-height:1.55;margin:6px 0}
+.badge{display:inline-block;background:#ffffff1f;border:1px solid #ffffff45;padding:7px 12px;border-radius:999px;margin:6px 7px 0 0;font-size:13px}
+.tabs{position:sticky;top:0;z-index:5;display:flex;overflow:auto;background:white;border-bottom:1px solid #d8e0ea;padding:0 4vw}
+.tab{border:0;background:none;padding:17px 16px;font-weight:700;cursor:pointer;white-space:nowrap;color:#4b5b70}
+.tab.active{color:var(--blue);border-bottom:3px solid var(--blue)}
+main{max-width:1450px;margin:auto;padding:28px 4vw 60px} .panel{display:none} .panel.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px} .card{background:white;border:1px solid #dde5ef;border-radius:16px;padding:20px;box-shadow:0 6px 20px #1831530c}
+.kpi{grid-column:span 3} .half{grid-column:span 6} .wide{grid-column:span 12} .third{grid-column:span 4}
+.kpi .num{font-size:30px;font-weight:800;color:var(--navy)} .label{font-size:13px;color:#68778b;text-transform:uppercase;letter-spacing:.05em}
+h2{color:var(--navy);font-size:26px;margin:0 0 18px} h3{margin:0 0 10px;color:var(--navy)} p,li{line-height:1.55}
+.note{background:#fff8e8;border-left:4px solid var(--gold);padding:14px;border-radius:8px;font-size:14px}
+.risk{background:#fff1f2;border-left:4px solid var(--red);padding:14px;border-radius:8px}
+.good{background:#effaf3;border-left:4px solid var(--green);padding:14px;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px} th,td{padding:11px 9px;border-bottom:1px solid #e5eaf0;text-align:left;vertical-align:top} th{background:#f6f8fb;color:#435167;position:sticky;top:52px}
+.metric{font-variant-numeric:tabular-nums} .pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#eaf2ff;color:#164d9b;font-size:12px;font-weight:700}
+.bar{height:8px;background:#e7edf5;border-radius:8px;overflow:hidden} .bar span{display:block;height:100%;background:var(--blue)}
+small{color:#6b7789} canvas{max-height:390px}
+@media(max-width:900px){.kpi,.half,.third{grid-column:span 12} header h1{font-size:27px}}
+@media print{.tabs{display:none}.panel{display:block!important;page-break-before:always}body{background:white}.card{box-shadow:none}}
+</style></head>
+<body>
+<header><h1>Executive Communications Intelligence Report</h1>
+<p><strong>VP Sara Duterte Impeachment</strong> · Prepared for the Presidential Communications Office (PCO)</p>
+<div><span class="badge">Reporting period: 30 June–21 July 2026</span><span class="badge">Saved search: VP Impeachment (ID 28859529)</span><span class="badge">Generated from retrieved Meltwater data</span></div>
+<p style="margin-top:18px">Purpose: support accurate, transparent and evidence-based public communication. This report does not recommend persuasion for or against any political figure.</p></header>
+<nav class="tabs">
+<button class="tab active" data-tab="overview">Executive Overview</button><button class="tab" data-tab="themes">Theme Breakdown</button>
+<button class="tab" data-tab="drivers">Conversation Drivers</button><button class="tab" data-tab="publicinfo">Public Information</button>
+<button class="tab" data-tab="stakeholders">Media & Stakeholders</button><button class="tab" data-tab="validation">Data Validation</button>
+</nav><main>
+<section id="overview" class="panel active"><div class="grid">
+<div class="card kpi"><div class="label">Mentions</div><div class="num">263,701</div><small>Daily aggregate total</small></div>
+<div class="card kpi"><div class="label">Engagement</div><div class="num">35.02M</div><small>Across retrieved channels</small></div>
+<div class="card kpi"><div class="label">Potential Reach</div><div class="num">209.13B</div><small>Non-unique estimated exposure</small></div>
+<div class="card kpi"><div class="label">Negative Mentions</div><div class="num">63,156</div><small>23.95% of sentiment-classified total</small></div>
+<div class="card wide"><h2>Executive Summary</h2>
+<p>The public conversation is dominated by the mechanics and legitimacy of the Senate impeachment trial, including the choice of presiding officer, senator-judge conduct, prosecution and defense arguments, evidentiary standards, and live access to proceedings. Hearing dates produced the clearest surges: July 6 recorded <b>30,019 mentions and 8.02M engagement</b>; July 14 recorded <b>25,402 mentions and 3.32M engagement</b>; and July 20 reached the period high of <b>42,369 mentions</b>.</p>
+<p>Five leading data-backed theme signals are: <b>impeachment trial</b> (49,176 mentions), <b>prosecution</b> (10,583), <b>defense</b> (9,047), <b>impeachment court</b> (8,129), and <b>Senate impeachment court</b> (5,659). These signals overlap and are not presented as mutually exclusive clusters.</p>
+<div class="note"><b>Key validation rule:</b> percentages in this report are calculated only from retrieved counts. Theme percentages are “incidence shares” against total mentions, not a partition of all conversation, because one post may contain several themes.</div></div>
+<div class="card half"><h3>Daily Mention Trend</h3><canvas id="dailyChart"></canvas></div>
+<div class="card half"><h3>Sentiment Distribution</h3><canvas id="sentChart"></canvas></div>
+<div class="card half"><h3>Platform Mention Distribution</h3><canvas id="platformChart"></canvas></div>
+<div class="card half"><h3>Platform Engagement</h3><canvas id="engChart"></canvas></div>
+<div class="card wide"><h3>Top Five Issues Dominating Attention</h3>
+<ol><li><b>Trial process and constitutional procedure:</b> presiding officer selection, voting, Senate rules and conduct of senator-judges.</li>
+<li><b>Prosecution evidence and allegations:</b> official records, videos, witness testimony and the grave-threat allegation.</li>
+<li><b>Defense arguments and burden of proof:</b> admissibility, credibility, due process and defense objections.</li>
+<li><b>Political motivation and institutional legitimacy:</b> claims of selectivity, partisan intent and integrity of the process.</li>
+<li><b>Public access and real-time updates:</b> livestreams, live updates and demand for understandable explanations of proceedings.</li></ol></div>
+</div></section>
+
+<section id="themes" class="panel"><div class="grid"><div class="card wide"><h2>Theme Breakdown: Retrieved Narrative Signals</h2>
+<div class="note">These are concise narrative clusters derived from retrieved keyphrase counts. They are non-exclusive. The “share” is calculated as theme mentions ÷ 263,713 platform-aggregate mentions and therefore should not be summed to 100%.</div>
+<table><thead><tr><th>Theme cluster</th><th>Concise summary</th><th>Mentions</th><th>Incidence share</th><th>Engagement</th><th>Potential reach</th><th>Momentum</th></tr></thead><tbody>
+<tr><td><b>Impeachment trial</b></td><td>Core trial proceedings, live hearings and procedural updates.</td><td class='metric'>49,176</td><td>18.65%<div class='bar'><span style='width:74.6%'></span></div></td><td>7,604,455</td><td>30,362,423,225</td><td><span class='pill'>Rising around hearing dates</span></td></tr><tr><td><b>Prosecution</b></td><td>Opening statements, burden of proof and prosecution presentation.</td><td class='metric'>10,583</td><td>4.01%<div class='bar'><span style='width:16.04%'></span></div></td><td>2,308,699</td><td>9,665,613,694</td><td><span class='pill'>Event-driven</span></td></tr><tr><td><b>Defense</b></td><td>Defense objections, legal arguments and attendance decisions.</td><td class='metric'>9,047</td><td>3.43%<div class='bar'><span style='width:13.72%'></span></div></td><td>1,489,426</td><td>9,213,928,171</td><td><span class='pill'>Event-driven</span></td></tr><tr><td><b>Impeachment court</b></td><td>Presiding officer, Senate rules and senator-judge conduct.</td><td class='metric'>8,129</td><td>3.08%<div class='bar'><span style='width:12.32%'></span></div></td><td>1,557,035</td><td>7,934,594,151</td><td><span class='pill'>Stable-high</span></td></tr><tr><td><b>Senate impeachment court</b></td><td>Constitutional roles, court composition and procedural legitimacy.</td><td class='metric'>5,659</td><td>2.15%<div class='bar'><span style='width:8.6%'></span></div></td><td>1,185,966</td><td>5,944,353,211</td><td><span class='pill'>Stable</span></td></tr><tr><td><b>Evidence</b></td><td>Videos, documents, testimony and admissibility questions.</td><td class='metric'>5,039</td><td>1.91%<div class='bar'><span style='width:7.64%'></span></div></td><td>1,185,827</td><td>4,414,850,902</td><td><span class='pill'>Rising on hearing days</span></td></tr><tr><td><b>Live updates</b></td><td>Real-time coverage, livestream links and hearing summaries.</td><td class='metric'>4,685</td><td>1.78%<div class='bar'><span style='width:7.12%'></span></div></td><td>1,215,784</td><td>4,814,982,259</td><td><span class='pill'>Rising during sessions</span></td></tr><tr><td><b>Accountability</b></td><td>Public accountability, integrity of proceedings and institutional trust.</td><td class='metric'>4,554</td><td>1.73%<div class='bar'><span style='width:6.92%'></span></div></td><td>507,748</td><td>623,865,974</td><td><span class='pill'>Stable</span></td></tr><tr><td><b>Subpoena</b></td><td>Witness attendance, document production and enforcement questions.</td><td class='metric'>4,553</td><td>1.73%<div class='bar'><span style='width:6.92%'></span></div></td><td>443,644</td><td>2,405,167,302</td><td><span class='pill'>Emerging</span></td></tr><tr><td><b>Live stream</b></td><td>Audience demand for direct access to hearings.</td><td class='metric'>4,028</td><td>1.53%<div class='bar'><span style='width:6.12%'></span></div></td><td>1,036,113</td><td>4,649,374,966</td><td><span class='pill'>Rising during sessions</span></td></tr>
+</tbody></table></div>
+<div class="card wide"><h3>Representative High-Engagement Coverage</h3>
+<table><thead><tr><th>Author / outlet</th><th>Platform</th><th>Date</th><th>Engagement</th><th>Reach</th><th>Narrative represented</th></tr></thead><tbody>
+<tr><td><b>ABS-CBN News</b></td><td>Facebook</td><td>Jul 6</td><td>228,750</td><td>30,158,031</td><td>Robin Padilla explains his vote and cites constitutional precision; the post became the highest-engagement retrieved item.</td></tr><tr><td><b>ABS-CBN News</b></td><td>Facebook</td><td>Jul 6</td><td>223,108</td><td>30,161,420</td><td>Prosecution opening statement emphasizing the importance of the impeachment trial.</td></tr><tr><td><b>GMA News</b></td><td>Facebook</td><td>Jul 13</td><td>192,866</td><td>29,410,465</td><td>Video evidence involving alleged threats and statements shown during the trial.</td></tr><tr><td><b>The Manila Times</b></td><td>Facebook</td><td>Jul 14</td><td>185,994</td><td>1,328,667</td><td>Live trial update post drawing sustained audience interaction.</td></tr><tr><td><b>Joel Villanueva</b></td><td>Facebook</td><td>Jul 6</td><td>170,084</td><td>1,281,728</td><td>Senator-judge statement committing to a decision based on evidence.</td></tr><tr><td><b>DWAR Abante Radyo</b></td><td>Facebook</td><td>Jul 16</td><td>165,059</td><td>2,025,092</td><td>Discussion of memes and the selection of the impeachment court presiding officer.</td></tr><tr><td><b>Philippine Star</b></td><td>Facebook</td><td>Jul 7</td><td>147,835</td><td>11,352,332</td><td>VP Sara meeting her defense team while skipping the second trial day.</td></tr><tr><td><b>Radyo Pilipinas</b></td><td>Facebook</td><td>Jul 6</td><td>146,105</td><td>1,844,930</td><td>Prosecution statement on the grave-threat allegation.</td></tr><tr><td><b>Kapuso Mo, Jessica Soho</b></td><td>Facebook</td><td>Jul 14</td><td>126,759</td><td>33,663,265</td><td>Interview addressing claims that the trial is politically motivated or selective.</td></tr><tr><td><b>NewsWatch Plus</b></td><td>Facebook</td><td>Jul 6</td><td>126,399</td><td>6,551,400</td><td>Prosecution frames the case as supported by financial documents and official reports.</td></tr>
+</tbody></table></div></div></section>
+
+<section id="drivers" class="panel"><div class="grid">
+<div class="card third"><h3>Highest engagement platform</h3><div class="num" style="font-size:25px;font-weight:800">Facebook</div><p>29.97M engagement from 24,920 mentions. Video clips, live coverage and personality-led posts drove interaction.</p></div>
+<div class="card third"><h3>Largest volume platform</h3><div class="num" style="font-size:25px;font-weight:800">X / Twitter</div><p>176,665 mentions, equal to 67.0% of platform-aggregate mentions, but only 1.49M engagement.</p></div>
+<div class="card third"><h3>Largest topic signal</h3><div class="num" style="font-size:25px;font-weight:800">Impeachment trial</div><p>49,176 mentions, 7.60M engagement and 30.36B potential reach.</p></div>
+<div class="card half"><h3>Fastest event-driven surges</h3><ul><li>July 6: trial opening and presiding-officer debate.</li><li>July 13–15: evidence presentation, prosecution/defense exchanges and live updates.</li><li>July 20–21: renewed volume spike; requires same-day content review to determine the exact trigger.</li></ul></div>
+<div class="card half"><h3>Topics requiring monitoring</h3><ul><li>Claims about constitutional requirements and who may preside.</li><li>Statements presented as evidence versus legally established findings.</li><li>Political-motivation claims and selective-prosecution narratives.</li><li>Witness, subpoena and evidentiary-admissibility discussions.</li><li>Memes or edited clips that remove procedural context.</li></ul></div>
+<div class="card wide"><h3>Driver Interpretation</h3><p>High engagement is concentrated in Facebook video and news-publisher posts, while high volume is concentrated on X. This means the same issue can appear “large” for different reasons: repetition and commentary on X, versus deep interaction and video consumption on Facebook. Reddit’s 25,241 mentions produced only 42,017 engagement but 80.71B potential reach; this reach should be treated cautiously because potential reach is not verified unique audience.</p></div>
+</div></section>
+
+<section id="publicinfo" class="panel"><div class="grid">
+<div class="card wide"><h2>Public Information & Communications Intelligence</h2>
+<table><thead><tr><th>Narrative</th><th>Primary public concern / question</th><th>Information gap</th><th>Recommended public-information response</th><th>Risk if unclarified</th></tr></thead><tbody>
+<tr><td><b>Trial process</b></td><td>Who presides, how votes work, what senator-judges may do.</td><td>Procedural rules are often discussed through partisan commentary.</td><td>Publish a plain-language process explainer with citations to the Constitution and Senate rules.</td><td>Procedural disagreement may be misrepresented as proof of illegitimacy.</td></tr>
+<tr><td><b>Evidence</b></td><td>What has actually been admitted, authenticated or challenged.</td><td>Viral clips may be described as conclusive before legal evaluation.</td><td>Maintain an evidence-status tracker: presented, objected to, admitted, pending ruling.</td><td>Allegation, testimony and established fact may become conflated.</td></tr>
+<tr><td><b>Prosecution vs defense</b></td><td>Who carries the burden of proof and what standards apply.</td><td>Legal concepts are translated inconsistently in social posts.</td><td>Create FAQs on burden of proof, admissibility, cross-examination and due process.</td><td>Public may interpret objections or procedural rulings as proof of guilt or innocence.</td></tr>
+<tr><td><b>Political motivation</b></td><td>Whether the process is selective or partisan.</td><td>Institutional roles and legal thresholds are not clearly separated from political claims.</td><td>Communicate verifiable timelines, official actions and procedural safeguards without characterizing motives.</td><td>Trust in the process may decline even when facts are available.</td></tr>
+<tr><td><b>Live access</b></td><td>Where to watch and how to verify summaries.</td><td>Fragmented livestream links and decontextualized clips.</td><td>Provide one authoritative hub for schedules, streams, transcripts and official documents.</td><td>Edited content may outpace authoritative information.</td></tr>
+</tbody></table></div>
+<div class="card half good"><h3>Immediate monitoring priority</h3><p>Track emerging claims within one hour of major hearings, especially those describing procedural votes, evidentiary rulings or witness testimony inaccurately.</p></div>
+<div class="card half risk"><h3>Requires factual clarification</h3><p>Prioritize claims that blur the distinction between an allegation, evidence presented, evidence admitted, and a final factual or legal finding.</p></div>
+<div class="card wide"><h3>Operational Recommendations for PCO</h3><ol>
+<li>Issue a daily “What happened in the trial” factual bulletin using neutral language and linked primary documents.</li>
+<li>Prepare modular FAQs on constitutional process, Senate trial rules, burden of proof, evidence status and next procedural steps.</li>
+<li>Publish hearing schedules and verified livestream links before each session; release transcripts or timestamped summaries afterward.</li>
+<li>Maintain a misinformation log containing the claim, source, spread metrics, verified correction and response status.</li>
+<li>Monitor daily: mention volume, engagement, negative sentiment, platform mix, top theme signals, top misleading claims and time-to-clarification.</li>
+</ol></div></div></section>
+
+<section id="stakeholders" class="panel"><div class="grid">
+<div class="card half"><h2>Top Sources by Retrieved Mentions</h2><table><thead><tr><th>Source</th><th>Mentions</th><th>Engagement</th><th>Reach</th></tr></thead><tbody>
+<tr><td><b>r/Philippines</b></td><td>22,221</td><td>34,100</td><td>79,854,231,655</td></tr><tr><td><b>r/newsPH</b></td><td>1,636</td><td>4,638</td><td>328,255,718</td></tr><tr><td><b>Bombo Radyo</b></td><td>1,522</td><td>10,238</td><td>204,890,658</td></tr><tr><td><b>MSN Philippines</b></td><td>761</td><td>67</td><td>14,571,508</td></tr><tr><td><b>r/pinoy</b></td><td>538</td><td>1,083</td><td>149,677,521</td></tr><tr><td><b>INQUIRER.net</b></td><td>470</td><td>20,755</td><td>2,096,668,032</td></tr><tr><td><b>Philstar.com</b></td><td>423</td><td>33,871</td><td>967,204,536</td></tr><tr><td><b>Abante TNT</b></td><td>362</td><td>646</td><td>30,126,950</td></tr><tr><td><b>Journal News</b></td><td>341</td><td>45</td><td>10,417,211</td></tr><tr><td><b>r/ChikaPH</b></td><td>283</td><td>462</td><td>314,325,992</td></tr><tr><td><b>Daily Tribune</b></td><td>271</td><td>510</td><td>120,975,676</td></tr><tr><td><b>Politiko</b></td><td>264</td><td>384</td><td>23,998,546</td></tr><tr><td><b>GMA Network</b></td><td>254</td><td>1,044</td><td>797,157,978</td></tr><tr><td><b>Manila Times</b></td><td>252</td><td>176</td><td>196,107,484</td></tr><tr><td><b>ABS-CBN</b></td><td>229</td><td>2,291</td><td>713,776,395</td></tr>
+</tbody></table></div>
+<div class="card half"><h2>Stakeholder Interpretation</h2><ul>
+<li><b>News publishers:</b> ABS-CBN News, GMA News, Philippine Star, INQUIRER.net, News5, Manila Bulletin and Manila Times repeatedly appear among high-engagement content.</li>
+<li><b>Political actors:</b> senator-judges, House prosecutors, defense counsel and named legal commentators drive procedural framing.</li>
+<li><b>Online communities:</b> r/Philippines is the largest retrieved source by mentions, followed by r/newsPH, r/pinoy and r/ChikaPH.</li>
+<li><b>Video audiences:</b> Facebook and YouTube audiences respond strongly to hearing clips, opening statements and confrontational exchanges.</li></ul>
+<div class="note">The connector returned source-level metrics and representative authors, but not a complete journalist-ranking table. Therefore, this report does not claim a definitive ranking of individual journalists.</div></div>
+<div class="card wide"><h3>Platform Metrics</h3><table><thead><tr><th>Platform</th><th>Mentions</th><th>Share of platform aggregate</th><th>Engagement</th><th>Potential reach</th></tr></thead><tbody>
+<tr><td><b>X / Twitter</b></td><td>176,665</td><td>66.99%</td><td>1,486,257</td><td>20,171,055,218</td></tr><tr><td><b>Reddit</b></td><td>25,241</td><td>9.57%</td><td>42,017</td><td>80,712,586,780</td></tr><tr><td><b>Facebook</b></td><td>24,920</td><td>9.45%</td><td>29,973,565</td><td>91,359,708,339</td></tr><tr><td><b>YouTube</b></td><td>18,097</td><td>6.86%</td><td>3,121,403</td><td>57,090,617,265</td></tr><tr><td><b>Online News</b></td><td>12,519</td><td>4.75%</td><td>74,554</td><td>12,951,591,711</td></tr><tr><td><b>Instagram</b></td><td>5,185</td><td>1.97%</td><td>323,570</td><td>3,625,403,302</td></tr><tr><td><b>Broadcast Audio</b></td><td>138</td><td>0.05%</td><td>0</td><td>11,084,200</td></tr><tr><td><b>Broadcast TV</b></td><td>83</td><td>0.03%</td><td>0</td><td>539,313</td></tr><tr><td><b>Print</b></td><td>58</td><td>0.02%</td><td>0</td><td>729,857</td></tr>
+</tbody></table></div></div></section>
+
+<section id="validation" class="panel"><div class="grid">
+<div class="card wide"><h2>Data Validation & Methodology</h2>
+<ul><li>Scope: saved search <b>VP Impeachment</b>, ID 28859529, from 2026-06-30 through 2026-07-21.</li>
+<li>Daily aggregate: 263,701 mentions, 35,021,513 engagement, 209,126,178,513 potential reach.</li>
+<li>Platform and sentiment endpoints returned 263,713 mentions, a difference of 12 records. This is disclosed rather than reconciled by estimation.</li>
+<li>Potential reach is non-unique and may differ by source methodology; it must not be described as verified audience size.</li>
+<li>Sentiment is automated classification: neutral 183,721; negative 63,156; positive 16,735; unknown 101.</li>
+<li>Theme metrics are keyphrase incidences and can overlap. No unsupported cluster-size percentages were created.</li>
+<li>A broad automated comparison request produced out-of-scope counts and was excluded from this report.</li>
+<li>Where journalist identity, exact misinformation prevalence, or exclusive cluster membership could not be calculated, the report explicitly states the limitation.</li></ul></div>
+<div class="card wide"><h3>Sentiment Data</h3><table><thead><tr><th>Sentiment</th><th>Mentions</th><th>Share</th><th>Engagement</th><th>Reach</th></tr></thead><tbody>
+<tr><td><b>Neutral</b></td><td>183,721</td><td>69.67%</td><td>27,309,048</td><td>143,112,149,851</td></tr><tr><td><b>Negative</b></td><td>63,156</td><td>23.95%</td><td>5,972,260</td><td>55,281,239,690</td></tr><tr><td><b>Positive</b></td><td>16,735</td><td>6.35%</td><td>1,739,808</td><td>10,723,785,353</td></tr><tr><td><b>Unknown</b></td><td>101</td><td>0.04%</td><td>404</td><td>9,265,179</td></tr>
+</tbody></table></div>
+</div></section>
+</main>
+<script>
+const tabs=document.querySelectorAll('.tab'), panels=document.querySelectorAll('.panel');
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>x.classList.remove('active'));panels.forEach(x=>x.classList.remove('active'));t.classList.add('active');document.getElementById(t.dataset.tab).classList.add('active')})
+Chart.defaults.font.family='Inter, Arial, sans-serif'; Chart.defaults.color='#536176';
+const daily=[["Jun 30", 3404, 528205, 2015594797], ["Jul 1", 1613, 227908, 845075550], ["Jul 2", 2602, 961492, 1857564880], ["Jul 3", 3848, 593230, 4174684799], ["Jul 4", 2434, 460966, 2426364557], ["Jul 5", 2979, 570204, 3136075865], ["Jul 6", 30019, 8016812, 31934953857], ["Jul 7", 26436, 6326905, 27384047104], ["Jul 8", 21505, 1210004, 14486413865], ["Jul 9", 8531, 954288, 4136402883], ["Jul 10", 5070, 704840, 2349226876], ["Jul 11", 2540, 273137, 1190467116], ["Jul 12", 2389, 294944, 1491908087], ["Jul 13", 15671, 2393869, 18823647088], ["Jul 14", 25402, 3321652, 25519982829], ["Jul 15", 21294, 2104398, 15874326868], ["Jul 16", 8470, 1628772, 5370197495], ["Jul 17", 4112, 820289, 2036014357], ["Jul 18", 1657, 266460, 612218679], ["Jul 19", 4637, 257769, 829994325], ["Jul 20", 42369, 2604253, 22298120368], ["Jul 21", 26719, 501116, 20332896268]], platforms=[["X / Twitter", 176665, 1486257, 20171055218], ["Reddit", 25241, 42017, 80712586780], ["Facebook", 24920, 29973565, 91359708339], ["YouTube", 18097, 3121403, 57090617265], ["Online News", 12519, 74554, 12951591711], ["Instagram", 5185, 323570, 3625403302], ["Broadcast Audio", 138, 0, 11084200], ["Broadcast TV", 83, 0, 539313], ["Print", 58, 0, 729857]], sentiment=[["Neutral", 183721, 27309048, 143112149851], ["Negative", 63156, 5972260, 55281239690], ["Positive", 16735, 1739808, 10723785353], ["Unknown", 101, 404, 9265179]];
+new Chart(document.getElementById('dailyChart'),{type:'line',data:{labels:daily.map(x=>x[0]),datasets:[{label:'Mentions',data:daily.map(x=>x[1]),tension:.25,fill:true}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}});
+new Chart(document.getElementById('sentChart'),{type:'doughnut',data:{labels:sentiment.map(x=>x[0]),datasets:[{data:sentiment.map(x=>x[1])}]},options:{responsive:true}});
+new Chart(document.getElementById('platformChart'),{type:'bar',data:{labels:platforms.slice(0,6).map(x=>x[0]),datasets:[{label:'Mentions',data:platforms.slice(0,6).map(x=>x[1])}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}}}});
+new Chart(document.getElementById('engChart'),{type:'bar',data:{labels:platforms.slice(0,6).map(x=>x[0]),datasets:[{label:'Engagement',data:platforms.slice(0,6).map(x=>x[2])}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}}}});
+</script></body></html>
